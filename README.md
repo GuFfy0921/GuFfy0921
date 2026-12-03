@@ -19,5 +19,5 @@ Estudiante de tercer año de **Ingeniería en Informática** en la Universidad B
 
 ## Contacto
 
-- LinkedIn: [martin-garrido-b0410a450](https://www.linkedin.com/in/martin-garrido-b0410a450/)
+- LinkedIn: [martin-garrido-inapaimilla](https://www.linkedin.com/in/martin-garrido-inapaimilla/)
 - Email: m.garrido0921@gmail.com
