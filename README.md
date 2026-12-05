@@ -4,6 +4,8 @@ Estudiante de tercer año de **Ingeniería en Informática** en la Universidad B
 
 **Buscando:** práctica profesional en desarrollo de software, datos o backend · jornada completa o part-time · convenio y seguro escolar.
 
+🌐 **Portafolio:** [guffy0921.github.io](https://guffy0921.github.io/)
+
 ## Proyectos
 
 | Proyecto | Qué muestra | Stack |
