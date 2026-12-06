@@ -14,6 +14,7 @@ Estudiante de tercer año de **Ingeniería en Informática** en la Universidad B
 | **[sello-libertador](https://github.com/GuFfy0921/sello-libertador)** | Gobernanza de emisión de títulos: multifirma 2-de-3, registro histórico de emisores y 8 pruebas unitarias | Solidity · Remix |
 | **[owasp-secure-pipeline](https://github.com/GuFfy0921/owasp-secure-pipeline)** | Nueve riesgos de seguridad con su remediación: código vulnerable vs. mitigado y controles por fase del SDLC | OWASP · SAST · DAST · SCA |
 | **[mask_yolo_detection](https://github.com/GuFfy0921/mask_yolo_detection)** | Detección de uso de mascarillas con YOLO26. mAP50 0,78 en test, con limitaciones documentadas | Python · YOLO · Colab |
+| **[ERP-TecElec](https://github.com/DrrFunky/ERP-TecElec)** | ERP de escritorio para solicitudes técnicas: Java Swing, DAO + JDBC sobre MySQL, contraseñas con PBKDF2 y 11 pruebas JUnit. Proyecto en equipo | Java · Swing · MySQL · JUnit |
 
 ## Stack
 
